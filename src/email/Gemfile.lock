@@ -3,7 +3,7 @@ GEM
   specs:
     base64 (0.2.0)
     bigdecimal (3.2.2)
-    date (3.4.1)
+    date (3.7.0)
     google-protobuf (4.33.0-aarch64-linux-musl)
       bigdecimal
       rake (>= 13)
@@ -39,12 +39,12 @@ GEM
     mini_mime (1.1.5)
     mustermann (3.0.3)
       ruby2_keywords (~> 0.0.1)
-    net-imap (0.5.8)
+    net-imap (0.5.15)
       date
       net-protocol
     net-pop (0.1.2)
       net-protocol
-    net-protocol (0.2.2)
+    net-protocol (0.4.0)
       timeout
     net-smtp (0.5.1)
       net-protocol
@@ -280,7 +280,7 @@ GEM
       rack-session (>= 2.0.0, < 3)
       tilt (~> 2.0)
     tilt (2.6.0)
-    timeout (0.4.3)
+    timeout (0.6.1)
 
 PLATFORMS
   aarch64-linux-musl
