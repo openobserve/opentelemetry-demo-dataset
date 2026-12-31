@@ -48,7 +48,7 @@ GEM
       timeout
     net-smtp (0.5.1)
       net-protocol
-    nio4r (2.7.4)
+    nio4r (2.8.1)
     openfeature-flagd-provider (0.1.0)
       grpc (~> 1.50)
       openfeature-sdk (~> 0.3)
@@ -258,7 +258,7 @@ GEM
     ostruct (0.6.3)
     pony (1.13.1)
       mail (>= 2.0)
-    puma (7.1.0)
+    puma (7.2.3)
       nio4r (~> 2.0)
     rack (3.2.4)
     rack-protection (4.2.1)
@@ -303,7 +303,7 @@ DEPENDENCIES
   opentelemetry-sdk (~> 1.10)
   ostruct
   pony (~> 1.13)
-  puma (~> 7.1)
+  puma (~> 7.2)
   rack (>= 3.2.3)
   rackup (~> 2.2)
   sinatra (~> 4.2)
